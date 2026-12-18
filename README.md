@@ -2,9 +2,10 @@
 
 Code for the paper
 
-> **[Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology](https://doi.org/10.5445/IR/1000198476)**<br>
+> **Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology**<br>
 > Linus Schilpp, Angelo Jovin Yamachui Sitcheu, Thomas Lautenschlager, Leonard Saur, Nils Friederich, Ralf Mikut, Stephan Allgeier<br>
-> *Proc. 36. Workshop Computational Intelligence, Berlin, 2026*
+> *Proc. 36. Workshop Computational Intelligence, Berlin, 2026*<br>
+> [Proceedings](https://doi.org/10.5445/IR/1000198476) | [arXiv](https://arxiv.org/abs/2612.05651)
 
 Training and evaluation code for seq-JEPA-dense and the baselines
 [SimCLR](https://proceedings.mlr.press/v119/chen20j.html) and
