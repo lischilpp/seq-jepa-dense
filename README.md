@@ -7,6 +7,11 @@ Code for the paper
 > *Proc. 36. Workshop Computational Intelligence, Berlin, 2026*<br>
 > [Proceedings](https://doi.org/10.5445/IR/1000198476) | [arXiv](https://arxiv.org/abs/2612.05651)
 
+<p align="center">
+  <img src="assets/seqjepa_vs_dense.svg" width="700"
+       alt="Prediction schemes: seq-JEPA predicts only the final step; seq-JEPA-dense predicts at every timestep using a causal mask">
+</p>
+
 Training and evaluation code for seq-JEPA-dense and the baselines
 [SimCLR](https://proceedings.mlr.press/v119/chen20j.html) and
 [seq-JEPA](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2f63d2963526bdd9ff1b8bcc2dc9905a-Abstract-Conference.html).
